@@ -1,1 +1,11 @@
-{"leads": []}
+{
+ "leads": [
+  {
+   "url": "https://gd.eppo.int/reporting/article-8550",
+   "title": "New data on quarantine pests and pests of the EPPO Alert List",
+   "verify_tls": true,
+   "source": "EPPO Reporting Service 2026/254",
+   "attempts": 0
+  }
+ ]
+}
