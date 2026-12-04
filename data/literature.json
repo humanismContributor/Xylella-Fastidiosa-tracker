@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-26",
+ "checked": "2026-12-04",
  "query": "xylella fastidiosa",
  "source": "OpenAlex (https://openalex.org), CC0",
  "seen_ids": [
@@ -324,9 +324,69 @@
   "W7238928852",
   "W7239418955",
   "W7239419514",
-  "W7239724658"
+  "W7239724658",
+  "W7239943500",
+  "W7240054522",
+  "W7240062311",
+  "W7240063967",
+  "W7240111649",
+  "W7240133068",
+  "W7240135783",
+  "W7242258721"
  ],
  "recent": [
+  {
+   "id": "W7242258721",
+   "title": "Bioactivity-Guided Isolation of Chetracin B and Its Evaluation against Xylella fastidiosa Biofilms in a Hydrodynamic Microfluidic Model",
+   "date": "2026-12-02",
+   "type": "preprint",
+   "source": "Research Square",
+   "authors": "Flaviana C. Susanto et al.",
+   "url": "https://doi.org/10.21203/rs.3.rs-11785502/v1",
+   "open_access_url": "https://www.researchsquare.com/article/rs-11785502/latest.pdf",
+   "topics": [
+    "Hosts, vectors and control"
+   ],
+   "places": []
+  },
+  {
+   "id": "W7240054522",
+   "title": "Quemadura marginal: la banda amarilla que separa a Xylella de la sal y de la sequía — y el roble que no la tenía",
+   "date": "2026-11-26",
+   "type": "article",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": "Lucas Mateo Tabares Franco et al.",
+   "url": "https://doi.org/10.5281/zenodo.24565151",
+   "open_access_url": "https://zenodo.org/records/24565152/files/Art-111%20%E2%80%94%20quemadura-marginal-banda-amarilla%20(Cosecha%2034)%20%E2%80%94%20depositada.pdf",
+   "topics": [],
+   "places": []
+  },
+  {
+   "id": "W7240062311",
+   "title": "El cancro atraviesa la hoja y la roña no: dos pares cítricos que se separan mirando ambas caras (y el envés)",
+   "date": "2026-11-26",
+   "type": "article",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": "Lucas Mateo Tabares Franco et al.",
+   "url": "https://doi.org/10.5281/zenodo.24569788",
+   "open_access_url": "https://zenodo.org/records/24569789/files/Art-221%20%E2%80%94%20cancro-citrico-cvc-zinc-dos-pares%20(Cosecha%2034)%20%E2%80%94%20depositada.pdf",
+   "topics": [],
+   "places": []
+  },
+  {
+   "id": "W7240063967",
+   "title": "Sin latencia y con eficiencia baja: 30 %, 5 % y 1,1 % por insecto en los sharpshooters de Xylella fastidiosa",
+   "date": "2026-11-26",
+   "type": "article",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": "Lucas Mateo Tabares Franco et al.",
+   "url": "https://doi.org/10.5281/zenodo.24568254",
+   "open_access_url": "https://zenodo.org/records/24568255/files/Art-172%20%E2%80%94%20xylella-sin-latencia-eficiencia%20(Cosecha%2034)%20%E2%80%94%20depositada.pdf",
+   "topics": [
+    "Hosts, vectors and control"
+   ],
+   "places": []
+  },
   {
    "id": "W7239724658",
    "title": "From recognition to responsibility: Plant health in One Health and food security governance",
@@ -398,7 +458,7 @@
    "source": "Zenodo (CERN European Organization for Nuclear Research)",
    "authors": "Lucas Mateo Tabares Franco",
    "url": "https://doi.org/10.5281/zenodo.24283467",
-   "open_access_url": "https://doi.org/10.5281/zenodo.24283467",
+   "open_access_url": "https://zenodo.org/records/24283468/files/Articulo%2002%20%E2%80%94%20Xylella%20fastidiosa%20en%20c%C3%ADtricos%20colombianos%20(2025).pdf",
    "topics": [],
    "places": []
   },
@@ -669,7 +729,7 @@
    "date": "2026-09-30",
    "type": "dissertation",
    "source": "IRIS Research product catalog (Sapienza University of Rome)",
-   "authors": "M. Kobayashi",
+   "authors": "Monica Kobayashi",
    "url": "https://openalex.org/W7221280252",
    "open_access_url": "https://hdl.handle.net/11573/1777700",
    "topics": [],
@@ -752,7 +812,7 @@
    "source": "Zenodo (CERN European Organization for Nuclear Research)",
    "authors": "Luca Lupinacci",
    "url": "https://doi.org/10.5281/zenodo.22935304",
-   "open_access_url": "https://doi.org/10.5281/zenodo.22935304",
+   "open_access_url": "https://zenodo.org/records/23388102/files/NP-SEE_Xylella_v3_EN.pdf",
    "topics": [
     "Hosts, vectors and control"
    ],
@@ -805,6 +865,21 @@
    "places": [
     "Morocco"
    ]
+  },
+  {
+   "id": "W7239943500",
+   "title": "Phytosanitary diagnosis of regulated organisms: verification of detection methods for Phytophthora ramorum",
+   "date": "2026-09-18",
+   "type": "dissertation",
+   "source": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+   "authors": "Luís André Rodrigues de Oliveira",
+   "url": "https://openalex.org/W7239943500",
+   "open_access_url": "https://hdl.handle.net/10316/124324",
+   "topics": [
+    "Detection and remote sensing",
+    "Hosts, vectors and control"
+   ],
+   "places": []
   },
   {
    "id": "W7213318711",
@@ -860,7 +935,7 @@
    "date": "2026-09-07",
    "type": "preprint",
    "source": "Research Square",
-   "authors": "DAVIS CHENG",
+   "authors": "Davis Cheng",
    "url": "https://doi.org/10.21203/rs.3.rs-10808775/v1",
    "open_access_url": "https://www.researchsquare.com/article/rs-10808775/latest.pdf",
    "topics": [
@@ -1103,7 +1178,7 @@
    "source": "Digital Library of Theses and Dissertations  (Universidade de São Paulo)",
    "authors": "Maria Oliveira",
    "url": "https://doi.org/10.11606/d.11.2026.tde-14102026-161145",
-   "open_access_url": "",
+   "open_access_url": "https://teses.usp.br/teses/disponiveis/11/11146/tde-14102026-161145/publico/Maria_Fernanda_Verissimo_de_Oliveira.pdf",
    "topics": [
     "Spread, outbreaks and surveillance",
     "Detection and remote sensing",
@@ -1175,7 +1250,7 @@
    "id": "W7167625189",
    "title": "Behavioral aspects influencing plant pathogen transmission by insect vectors",
    "date": "2026-07-07",
-   "type": "article",
+   "type": "review",
    "source": "Tropical Plant Pathology",
    "authors": "Alberto Fereres",
    "url": "https://doi.org/10.1007/s40858-026-00822-8",
@@ -1194,7 +1269,7 @@
    "source": "Zenodo (CERN European Organization for Nuclear Research)",
    "authors": "Anne-Laure Boutigny et al.",
    "url": "https://doi.org/10.5281/zenodo.21281044",
-   "open_access_url": "https://doi.org/10.5281/zenodo.21281044",
+   "open_access_url": "https://zenodo.org/records/21281045/files/Final%20report%202022-A-406%20Xf-DORM.pdf",
    "topics": [
     "Detection and remote sensing",
     "Hosts, vectors and control"
@@ -1375,7 +1450,7 @@
    "date": "2026-06-26",
    "type": "article",
    "source": "Journal of Plant Production and Sustainability",
-   "authors": "Alhassan Alhassan Bala",
+   "authors": "A. Bala",
    "url": "https://openalex.org/W7220253433",
    "open_access_url": "https://jplantps.org/index.php/jpps/article/download/35/24",
    "topics": [
@@ -1645,7 +1720,7 @@
    "source": "Zenodo (CERN European Organization for Nuclear Research)",
    "authors": "Thomas Invidia",
    "url": "https://doi.org/10.5281/zenodo.20377974",
-   "open_access_url": "https://doi.org/10.5281/zenodo.20377974",
+   "open_access_url": "https://zenodo.org/records/20377975/files/CONTRIBUTO-FIDAF-Nota-a-Trib.-Civile-Lecce-n.-222-2026%20-%20THOMAS%20INVIDIA.pdf",
    "topics": [],
    "places": []
   },
@@ -1824,83 +1899,6 @@
     "Hosts, vectors and control"
    ],
    "places": []
-  },
-  {
-   "id": "W7160577359",
-   "title": "Cicio biologico e fenologia di Cicadella viridis (L.) (Homoptera: Cicadellidae) in due aree climatiche dell'/talia nord-orientale",
-   "date": "2026-04-28",
-   "type": "article",
-   "source": "Riviste UNIMI (Università degli studi di Milano)",
-   "authors": "F. Pavan et al.",
-   "url": "https://openalex.org/W7160577359",
-   "open_access_url": "https://riviste.unimi.it/index.php/bzab/article/download/31453/26145",
-   "topics": [
-    "Hosts, vectors and control"
-   ],
-   "places": [
-    "Italy"
-   ]
-  },
-  {
-   "id": "W7154961773",
-   "title": "Visibility graph analysis of informational properties of MODIS satellite evapotranspiration time series for discerning olive diseases caused by Xylella fastidiosa",
-   "date": "2026-04-28",
-   "type": "article",
-   "source": "Journal of Physics Complexity",
-   "authors": "Luciano Telesca et al.",
-   "url": "https://doi.org/10.1088/2632-072x/ae6218",
-   "open_access_url": "https://doi.org/10.1088/2632-072x/ae6218",
-   "topics": [
-    "Detection and remote sensing"
-   ],
-   "places": [
-    "Italy"
-   ]
-  },
-  {
-   "id": "W7160233871",
-   "title": "Decoding the Functional Proteome of Vitis: Past, Present, and Future",
-   "date": "2026-04-24",
-   "type": "review",
-   "source": "Plants",
-   "authors": "Ivana Tomaz et al.",
-   "url": "https://doi.org/10.3390/plants15091314",
-   "open_access_url": "https://doi.org/10.3390/plants15091314",
-   "topics": [
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7155215870",
-   "title": "Bacterial threats to blueberry (Vaccinium spp.) production: A synthesis of pathogen diversity, epidemiology and control strategies",
-   "date": "2026-04-22",
-   "type": "review",
-   "source": "Microbial Pathogenesis",
-   "authors": "Gökhan Erarslan et al.",
-   "url": "https://doi.org/10.1016/j.micpath.2026.108494",
-   "open_access_url": "",
-   "topics": [
-    "Spread, outbreaks and surveillance",
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7154694314",
-   "title": "A land-based pathway to carbon neutrality in rural districts",
-   "date": "2026-04-17",
-   "type": "article",
-   "source": "Frontiers in Environmental Science",
-   "authors": "Gabriele Pizzileo et al.",
-   "url": "https://doi.org/10.3389/fenvs.2026.1792209",
-   "open_access_url": "https://public-pages-files-2025.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1792209/pdf",
-   "topics": [],
-   "places": [
-    "Italy",
-    "Mediterranean",
-    "Puglia"
-   ]
   }
  ]
 }
