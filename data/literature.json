@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04",
+ "checked": "2026-12-10",
  "query": "xylella fastidiosa",
  "source": "OpenAlex (https://openalex.org), CC0",
  "seen_ids": [
@@ -332,9 +332,123 @@
   "W7240111649",
   "W7240133068",
   "W7240135783",
-  "W7242258721"
+  "W7242258721",
+  "W7242601026",
+  "W7242623974",
+  "W7242791973",
+  "W7245036358",
+  "W7247622736",
+  "W7247745592",
+  "W7248849181",
+  "W7249915080"
  ],
  "recent": [
+  {
+   "id": "W7249915080",
+   "title": "Plant-Pathogen-Insect Triads: Ecological Networks, Coevolution and Emerging Disease Dynamics",
+   "date": "2026-12-09",
+   "type": "book-chapter",
+   "source": "",
+   "authors": "Chanchal Yadav",
+   "url": "https://doi.org/10.67465/mindradix.088.13",
+   "open_access_url": "https://mindradix-cdn.b-cdn.net/books/chapters/70d2ca54-ca1b-4274-9183-e11d00551896-Ch.-13.pdf",
+   "topics": [
+    "Spread, outbreaks and surveillance",
+    "Hosts, vectors and control"
+   ],
+   "places": []
+  },
+  {
+   "id": "W7164055321",
+   "title": "Overwinter Recovery in Perennial Crops: Insights from Pierce’s Disease and Related Pathosystems",
+   "date": "2026-12-08",
+   "type": "article",
+   "source": "Plant Disease",
+   "authors": "Ofir Bahar et al.",
+   "url": "https://doi.org/10.1094/pdis-03-26-0578-fe",
+   "open_access_url": "",
+   "topics": [
+    "Spread, outbreaks and surveillance",
+    "Hosts, vectors and control"
+   ],
+   "places": []
+  },
+  {
+   "id": "W7248849181",
+   "title": "Dalla genomica all’oliveto 4.0: le sfide della ricerca per il futuro della filiera olivo-olio",
+   "date": "2026-12-08",
+   "type": "article",
+   "source": "Geo-Info",
+   "authors": "Paolo Ranalli et al.",
+   "url": "https://doi.org/10.35948/geo/geoinfo/45925_7533",
+   "open_access_url": "https://doi.org/10.35948/geo/geoinfo/45925_7533",
+   "topics": [
+    "Hosts, vectors and control"
+   ],
+   "places": []
+  },
+  {
+   "id": "W7247622736",
+   "title": "First Report of Xylella fastidiosa on Leptospermum scoparium: In-Field Assessment and Molecular Identification",
+   "date": "2026-12-07",
+   "type": "article",
+   "source": "Pathogens",
+   "authors": "Athos Pedrelli et al.",
+   "url": "https://doi.org/10.3390/pathogens15121281",
+   "open_access_url": "https://doi.org/10.3390/pathogens15121281",
+   "topics": [
+    "Spread, outbreaks and surveillance",
+    "Hosts, vectors and control"
+   ],
+   "places": [
+    "Italy",
+    "Puglia"
+   ]
+  },
+  {
+   "id": "W7242601026",
+   "title": "Symbiotic and environmental bacterial diversity in the spittlebug Philaenus tesselatus across host plants in Tunisia",
+   "date": "2026-12-04",
+   "type": "article",
+   "source": "Arthropod-Plant Interactions",
+   "authors": "Sonia Boukhris‐Bouhachem et al.",
+   "url": "https://doi.org/10.1007/s11829-026-10317-7",
+   "open_access_url": "",
+   "topics": [
+    "Hosts, vectors and control"
+   ],
+   "places": [
+    "Tunisia"
+   ]
+  },
+  {
+   "id": "W7245036358",
+   "title": "Il sistema agroalimentare salentino tra multifunzionalità, complessità territoriale e strategie di rigenerazione",
+   "date": "2026-12-04",
+   "type": "article",
+   "source": "L'Idomeneo",
+   "authors": "Fabio Lazzari",
+   "url": "https://openalex.org/W7245036358",
+   "open_access_url": "https://ese-journals.unisalento.it/index.php/idomeneo/article/download/33524/27528",
+   "topics": [],
+   "places": [
+    "Puglia"
+   ]
+  },
+  {
+   "id": "W7242623974",
+   "title": "Canker passes through the leaf and scab does not: two citrus pairs that are separated by looking at both faces (and the underside)",
+   "date": "2026-12-03",
+   "type": "article",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": "Lucas Mateo Tabares Franco et al.",
+   "url": "https://doi.org/10.5281/zenodo.24810904",
+   "open_access_url": "https://doi.org/10.5281/zenodo.24810904",
+   "topics": [],
+   "places": [
+    "Spain"
+   ]
+  },
   {
    "id": "W7242258721",
    "title": "Bioactivity-Guided Isolation of Chetracin B and Its Evaluation against Xylella fastidiosa Biofilms in a Hydrodynamic Microfluidic Model",
@@ -345,6 +459,22 @@
    "url": "https://doi.org/10.21203/rs.3.rs-11785502/v1",
    "open_access_url": "https://www.researchsquare.com/article/rs-11785502/latest.pdf",
    "topics": [
+    "Hosts, vectors and control"
+   ],
+   "places": []
+  },
+  {
+   "id": "W7247745592",
+   "title": "Emerging plant disease epidemics and their impact on global food security: A comprehensive review",
+   "date": "2026-12-01",
+   "type": "article",
+   "source": "International Journal of Advanced Biochemistry Research",
+   "authors": "Bontha Rajasekar",
+   "url": "https://doi.org/10.33545/26174693.2026.v10.i12se.92642",
+   "open_access_url": "https://www.biochemjournal.com/archives/2026/vol10issue12S/PartE/S-10-11-340-983.pdf",
+   "topics": [
+    "Spread, outbreaks and surveillance",
+    "Detection and remote sensing",
     "Hosts, vectors and control"
    ],
    "places": []
@@ -395,7 +525,7 @@
    "source": "Outlook on Agriculture",
    "authors": "Shashi B. Sharma et al.",
    "url": "https://doi.org/10.1177/00307270261508468",
-   "open_access_url": "https://doi.org/10.1177/00307270261508468",
+   "open_access_url": "https://journals.sagepub.com/doi/pdf/10.1177/00307270261508468",
    "topics": [
     "Spread, outbreaks and surveillance",
     "Hosts, vectors and control"
@@ -571,7 +701,7 @@
    "source": "Plant Protection",
    "authors": "Ioannis Vagelas",
    "url": "https://doi.org/10.33804/pp.010.05.6245",
-   "open_access_url": "https://doi.org/10.33804/pp.010.05.6245",
+   "open_access_url": "https://esciencepress.net/journals/PP/article/viewFile/6245/pdf",
    "topics": [
     "Spread, outbreaks and surveillance",
     "Hosts, vectors and control"
@@ -1042,7 +1172,7 @@
    "source": "Plant Stress",
    "authors": "Giovanni Benelli et al.",
    "url": "https://doi.org/10.1016/j.stress.2026.101524",
-   "open_access_url": "https://doi.org/10.1016/j.stress.2026.101524",
+   "open_access_url": "https://www.sciencedirect.com/science/article/pii/S2667064X26003064/pdf",
    "topics": [
     "Spread, outbreaks and surveillance",
     "Detection and remote sensing",
@@ -1089,7 +1219,7 @@
    "source": "Scientific Reports",
    "authors": "Erica Maria Lovello et al.",
    "url": "https://doi.org/10.1038/s41598-026-63143-5",
-   "open_access_url": "https://doi.org/10.1038/s41598-026-63143-5",
+   "open_access_url": "https://www.nature.com/articles/s41598-026-63143-5.pdf",
    "topics": [
     "Spread, outbreaks and surveillance",
     "Detection and remote sensing"
@@ -1517,7 +1647,7 @@
    "source": "Annual Review of Phytopathology",
    "authors": "Kaarthik Ramesh et al.",
    "url": "https://doi.org/10.1146/annurev-phyto-011325-110907",
-   "open_access_url": "https://doi.org/10.1146/annurev-phyto-011325-110907",
+   "open_access_url": "https://www.annualreviews.org/content/journals/10.1146/annurev-phyto-011325-110907?crawler=true&mimetype=application/pdf",
    "topics": [
     "Spread, outbreaks and surveillance",
     "Detection and remote sensing",
@@ -1533,21 +1663,6 @@
    "source": "Figshare",
    "authors": "Susmita Aown",
    "url": "https://openalex.org/W7165076105",
-   "open_access_url": "",
-   "topics": [
-    "Spread, outbreaks and surveillance",
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7164055321",
-   "title": "Overwinter recovery in perennial crops: Insights from Pierce’s disease and related pathosystems",
-   "date": "2026-06-09",
-   "type": "article",
-   "source": "Plant Disease",
-   "authors": "Ofir Bahar et al.",
-   "url": "https://doi.org/10.1094/pdis-03-26-0578-fe",
    "open_access_url": "",
    "topics": [
     "Spread, outbreaks and surveillance",
@@ -1593,7 +1708,7 @@
    "source": "Biology",
    "authors": "Duncan D. Jaroslow et al.",
    "url": "https://doi.org/10.3390/biology15110886",
-   "open_access_url": "https://doi.org/10.3390/biology15110886",
+   "open_access_url": "https://www.mdpi.com/2079-7737/15/11/886/pdf",
    "topics": [
     "Spread, outbreaks and surveillance",
     "Hosts, vectors and control"
@@ -1676,7 +1791,7 @@
    "source": "Revista de la Facultad de Ciencias Agrarias UNCuyo",
    "authors": "Bárbara Soledad Defea et al.",
    "url": "https://doi.org/10.48162/rev.39.218",
-   "open_access_url": "https://doi.org/10.48162/rev.39.218",
+   "open_access_url": "https://revistas.uncu.edu.ar/ojs3/index.php/RFCA/article/download/8960/9136",
    "topics": [
     "Spread, outbreaks and surveillance",
     "Hosts, vectors and control"
@@ -1792,110 +1907,6 @@
    "url": "https://openalex.org/W7165305021",
    "open_access_url": "http://hdl.handle.net/10256/29094",
    "topics": [
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7160414080",
-   "title": "A Farmer's Guide to Integrated Management of Xylella fastidiosa and its Vector in Olive Groves",
-   "date": "2026-05-06",
-   "type": "article",
-   "source": "Zenodo (CERN European Organization for Nuclear Research)",
-   "authors": "Francine Martin et al.",
-   "url": "https://doi.org/10.5281/zenodo.20051050",
-   "open_access_url": "https://doi.org/10.5281/zenodo.20051050",
-   "topics": [
-    "Spread, outbreaks and surveillance",
-    "Hosts, vectors and control"
-   ],
-   "places": [
-    "Italy",
-    "Mediterranean",
-    "Puglia"
-   ]
-  },
-  {
-   "id": "W7238928852",
-   "title": "Overvåkings- og kartleggingsprogram for Xylella fastidiosa 2025",
-   "date": "2026-05-06",
-   "type": "report",
-   "source": "NVA (Nasjonalt vitenarkiv)",
-   "authors": "Özgün C. O. Umu et al.",
-   "url": "https://openalex.org/W7238928852",
-   "open_access_url": "https://hdl.handle.net/11250/5514359",
-   "topics": [],
-   "places": []
-  },
-  {
-   "id": "W7160280131",
-   "title": "Pathobiome: Driven Innovations in Sustainable Olive Disease Management",
-   "date": "2026-05-05",
-   "type": "article",
-   "source": "International Journal of Agriculture Innovations and Cutting-Edge Research",
-   "authors": "Misbah-Ud-Din Ahmed et al.",
-   "url": "https://doi.org/10.67244/jai.bwo-researches.v4i2.a235",
-   "open_access_url": "https://jai.bwo-researches.com/index.php/jwr/article/download/235/211",
-   "topics": [
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7124276330",
-   "title": "Plant disease detonators: Lamp oil, agrarian change, and the historical-material making of the Xylella fastidiosa outbreak in southern Italy",
-   "date": "2026-05-02",
-   "type": "article",
-   "source": "Journal of Political Ecology",
-   "authors": "Fabio Gatti",
-   "url": "https://doi.org/10.2458/jpe.8341",
-   "open_access_url": "https://doi.org/10.2458/jpe.8341",
-   "topics": [
-    "Spread, outbreaks and surveillance"
-   ],
-   "places": [
-    "Italy",
-    "Puglia"
-   ]
-  },
-  {
-   "id": "W7236525959",
-   "title": "Ecological Structure, Processes, and Biolgoical Control in Management of Vector-Borne Disease in Perennial Agroecosystems",
-   "date": "2026-05-01",
-   "type": "dissertation",
-   "source": "OakTrust (Texas A&M University Libraries)",
-   "authors": "Jacy L. Lewis",
-   "url": "https://openalex.org/W7236525959",
-   "open_access_url": "",
-   "topics": [
-    "Spread, outbreaks and surveillance",
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7159951587",
-   "title": "9. Xylella fastidiosa in Europe: The Sputacchina and the Invisible Fire",
-   "date": "2026-04-29",
-   "type": "book-chapter",
-   "source": "Cornell University Press eBooks",
-   "authors": "",
-   "url": "https://doi.org/10.1515/9781501786105-011",
-   "open_access_url": "",
-   "topics": [],
-   "places": []
-  },
-  {
-   "id": "W7202162821",
-   "title": "Detection and phylogenic relationships of Xylella fastidiosa strains from different host plants",
-   "date": "2026-04-29",
-   "type": "article",
-   "source": "Bulgarian Journal of Agricultural Science",
-   "authors": "Jebraeil Bahmani et al.",
-   "url": "https://doi.org/10.61308/9ebq9f30",
-   "open_access_url": "https://agriacad.eu/ojs/index.php/bjas/article/download/6795/5719",
-   "topics": [
-    "Detection and remote sensing",
     "Hosts, vectors and control"
    ],
    "places": []
