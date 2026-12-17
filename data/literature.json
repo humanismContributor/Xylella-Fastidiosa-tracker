@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10",
+ "checked": "2026-12-17",
  "query": "xylella fastidiosa",
  "source": "OpenAlex (https://openalex.org), CC0",
  "seen_ids": [
@@ -129,6 +129,7 @@
   "W4417535143",
   "W7110547524",
   "W7110606177",
+  "W7113483754",
   "W7114911250",
   "W7116689892",
   "W7117145025",
@@ -340,9 +341,58 @@
   "W7247622736",
   "W7247745592",
   "W7248849181",
-  "W7249915080"
+  "W7249915080",
+  "W7250768034",
+  "W7252531496"
  ],
  "recent": [
+  {
+   "id": "W7171679029",
+   "title": "Multi-year SAVI time series reveal stress signals preceding olive quick decline syndrome: evidence from an Apulian outbreak hotspot",
+   "date": "2026-12-15",
+   "type": "article",
+   "source": "European Journal of Remote Sensing",
+   "authors": "Lorenzo Crecco et al.",
+   "url": "https://doi.org/10.1080/22797254.2026.2765122",
+   "open_access_url": "https://www.tandfonline.com/doi/pdf/10.1080/22797254.2026.2765122?needAccess=true",
+   "topics": [
+    "Spread, outbreaks and surveillance",
+    "Detection and remote sensing",
+    "Hosts, vectors and control"
+   ],
+   "places": [
+    "Italy",
+    "Puglia"
+   ]
+  },
+  {
+   "id": "W7252531496",
+   "title": "Estudio genético del olivo cuatricentenario de Arauco, La Rioja, Argentina",
+   "date": "2026-12-14",
+   "type": "article",
+   "source": "UNLaR Ciencia",
+   "authors": "Daniel Ricardo W. Masuelli et al.",
+   "url": "https://openalex.org/W7252531496",
+   "open_access_url": "https://revistaelectronica.unlar.edu.ar/index.php/unlarciencia/article/download/1205/955",
+   "topics": [],
+   "places": []
+  },
+  {
+   "id": "W7170036950",
+   "title": "Identification of an Almond Cultivar Resistant to Xylella fastidiosa subsp. fastidiosa and Insights into Host-specific Bacterial Behavior",
+   "date": "2026-12-10",
+   "type": "article",
+   "source": "Plant Disease",
+   "authors": "Miri Vanunu et al.",
+   "url": "https://doi.org/10.1094/pdis-02-26-0369-re",
+   "open_access_url": "http://hdl.handle.net/10261/447288",
+   "topics": [
+    "Hosts, vectors and control"
+   ],
+   "places": [
+    "Israel"
+   ]
+  },
   {
    "id": "W7249915080",
    "title": "Plant-Pathogen-Insect Triads: Ecological Networks, Coevolution and Emerging Disease Dynamics",
@@ -612,7 +662,7 @@
    "source": "Smart Agricultural Technology",
    "authors": "Emanuele Chiaromonte et al.",
    "url": "https://doi.org/10.1016/j.atech.2026.102743",
-   "open_access_url": "https://doi.org/10.1016/j.atech.2026.102743",
+   "open_access_url": "https://www.sciencedirect.com/science/article/pii/S2772375526009676/pdf",
    "topics": [
     "Spread, outbreaks and surveillance",
     "Detection and remote sensing",
@@ -1285,22 +1335,6 @@
    ]
   },
   {
-   "id": "W7170036950",
-   "title": "Identification of an Almond Cultivar Resistant to Xylella fastidiosa subsp. fastidiosa and Insights into Host-Specific Bacterial Behavior",
-   "date": "2026-07-22",
-   "type": "article",
-   "source": "Plant Disease",
-   "authors": "Miri Vanunu et al.",
-   "url": "https://doi.org/10.1094/pdis-02-26-0369-re",
-   "open_access_url": "http://hdl.handle.net/10261/447288",
-   "topics": [
-    "Hosts, vectors and control"
-   ],
-   "places": [
-    "Israel"
-   ]
-  },
-  {
    "id": "W7224093414",
    "title": "Dinâmica da colonização e multiplicação de Xylella fastidiosa subsp. pauca influenciada pela temperatura",
    "date": "2026-07-21",
@@ -1326,6 +1360,7 @@
    "url": "https://doi.org/10.64898/2026.07.18.739329",
    "open_access_url": "https://www.biorxiv.org/content/biorxiv/early/2026/07/20/2026.07.18.739329.full.pdf",
    "topics": [
+    "Spread, outbreaks and surveillance",
     "Hosts, vectors and control"
    ],
    "places": [
@@ -1773,7 +1808,7 @@
    "title": "The epidemiology of wild–crop interfaces: integrating ecology, evolution and management through modelling",
    "date": "2026-05-28",
    "type": "article",
-   "source": "Philosophical Transactions of the Royal Society B Biological Sciences",
+   "source": "Philosophical Transactions of the Royal Society B: Biological Sciences",
    "authors": "Emerson M. Del Ponte et al.",
    "url": "https://doi.org/10.1098/rstb.2025.0110",
    "open_access_url": "https://doi.org/10.1098/rstb.2025.0110",
@@ -1878,34 +1913,6 @@
    "authors": "Maria Cañellas Cifre",
    "url": "https://openalex.org/W7163611269",
    "open_access_url": "https://hdl.handle.net/10803/697572",
-   "topics": [
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7161128576",
-   "title": "Xylem endophytes of Salicaceae: potential role in mitigating disease symptoms from Xylella fastidiosa or Brenneria salicis",
-   "date": "2026-05-13",
-   "type": "article",
-   "source": "New Phytologist",
-   "authors": "Lena Pesenti et al.",
-   "url": "https://doi.org/10.1111/nph.71230",
-   "open_access_url": "",
-   "topics": [
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7165305021",
-   "title": "Aggressiveness of Subspecies and Sequence Types of Xylella fastidiosa and Plant Response in Nicotiana benthamiana",
-   "date": "2026-05-08",
-   "type": "article",
-   "source": "Universitat de Girona Digital Repository (Universitat de Girona)",
-   "authors": "Aniol Buisac et al.",
-   "url": "https://openalex.org/W7165305021",
-   "open_access_url": "http://hdl.handle.net/10256/29094",
    "topics": [
     "Hosts, vectors and control"
    ],
