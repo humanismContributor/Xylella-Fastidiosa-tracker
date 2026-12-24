@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17",
+ "checked": "2026-12-24",
  "query": "xylella fastidiosa",
  "source": "OpenAlex (https://openalex.org), CC0",
  "seen_ids": [
@@ -343,7 +343,9 @@
   "W7248849181",
   "W7249915080",
   "W7250768034",
-  "W7252531496"
+  "W7252531496",
+  "W7253710403",
+  "W7254080961"
  ],
  "recent": [
   {
@@ -472,20 +474,6 @@
    ]
   },
   {
-   "id": "W7245036358",
-   "title": "Il sistema agroalimentare salentino tra multifunzionalità, complessità territoriale e strategie di rigenerazione",
-   "date": "2026-12-04",
-   "type": "article",
-   "source": "L'Idomeneo",
-   "authors": "Fabio Lazzari",
-   "url": "https://openalex.org/W7245036358",
-   "open_access_url": "https://ese-journals.unisalento.it/index.php/idomeneo/article/download/33524/27528",
-   "topics": [],
-   "places": [
-    "Puglia"
-   ]
-  },
-  {
    "id": "W7242623974",
    "title": "Canker passes through the leaf and scab does not: two citrus pairs that are separated by looking at both faces (and the underside)",
    "date": "2026-12-03",
@@ -497,6 +485,20 @@
    "topics": [],
    "places": [
     "Spain"
+   ]
+  },
+  {
+   "id": "W7245036358",
+   "title": "Il sistema agroalimentare salentino tra multifunzionalità, complessità territoriale e strategie di rigenerazione",
+   "date": "2026-12-02",
+   "type": "article",
+   "source": "L'Idomeneo",
+   "authors": "Fabio Lazzari",
+   "url": "https://doi.org/10.1285/i20380313v42p323-342",
+   "open_access_url": "https://ese-journals.unisalento.it/index.php/idomeneo/article/download/33524/27528",
+   "topics": [],
+   "places": [
+    "Puglia"
    ]
   },
   {
@@ -598,20 +600,6 @@
     "Spread, outbreaks and surveillance",
     "Detection and remote sensing",
     "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7238865180",
-   "title": "Chemical profiles and anti- Xylella fastidiosa activity of essential oils from Eugenia uniflora fresh and dried leaves: An exploratory comparison via molecular docking",
-   "date": "2026-11-22",
-   "type": "article",
-   "source": "Journal of Biologically Active Products from Nature",
-   "authors": "Juliana B. G. Ferreira et al.",
-   "url": "https://doi.org/10.1080/22311866.2026.2764852",
-   "open_access_url": "",
-   "topics": [
-    "Detection and remote sensing"
    ],
    "places": []
   },
@@ -722,6 +710,20 @@
    "url": "https://doi.org/10.13140/rg.2.2.34777.48484",
    "open_access_url": "",
    "topics": [],
+   "places": []
+  },
+  {
+   "id": "W7238865180",
+   "title": "Chemical profiles and anti- Xylella fastidiosa activity of essential oils from Eugenia uniflora fresh and dried leaves: An exploratory comparison via molecular docking",
+   "date": "2026-11-02",
+   "type": "article",
+   "source": "Journal of Biologically Active Products from Nature",
+   "authors": "Juliana B. G. Ferreira et al.",
+   "url": "https://doi.org/10.1080/22311866.2026.2764852",
+   "open_access_url": "",
+   "topics": [
+    "Detection and remote sensing"
+   ],
    "places": []
   },
   {
@@ -1172,6 +1174,18 @@
     "Mediterranean",
     "Puglia"
    ]
+  },
+  {
+   "id": "W7253710403",
+   "title": "Modeling the Potential Distribution of Kolla paulula and Xylella fastidiosa in Taiwan under Climate Change Using MaxEnt Models",
+   "date": "2026-09-01",
+   "type": "article",
+   "source": "台灣農業研究",
+   "authors": "Wan-Hsiu Yang et al.",
+   "url": "https://doi.org/10.6156/jtar.202609_75(3).0014",
+   "open_access_url": "",
+   "topics": [],
+   "places": []
   },
   {
    "id": "W7204711510",
@@ -1809,7 +1823,7 @@
    "date": "2026-05-28",
    "type": "article",
    "source": "Philosophical Transactions of the Royal Society B: Biological Sciences",
-   "authors": "Emerson M. Del Ponte et al.",
+   "authors": "Emerson Medeiros Del Ponte et al.",
    "url": "https://doi.org/10.1098/rstb.2025.0110",
    "open_access_url": "https://doi.org/10.1098/rstb.2025.0110",
    "topics": [
@@ -1900,20 +1914,6 @@
    "open_access_url": "",
    "topics": [
     "Spread, outbreaks and surveillance",
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7163611269",
-   "title": "Diversidad microbiana asociada a la infección por Xylella fastidiosa en plantas silvestres de las Islas Baleares",
-   "date": "2026-05-15",
-   "type": "dissertation",
-   "source": "Tesis Doctorals en Xarxa (Consorci de Serveis Universitaris de Catalunya)",
-   "authors": "Maria Cañellas Cifre",
-   "url": "https://openalex.org/W7163611269",
-   "open_access_url": "https://hdl.handle.net/10803/697572",
-   "topics": [
     "Hosts, vectors and control"
    ],
    "places": []
