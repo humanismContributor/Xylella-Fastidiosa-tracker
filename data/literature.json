@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-31",
  "query": "xylella fastidiosa",
  "source": "OpenAlex (https://openalex.org), CC0",
  "seen_ids": [
@@ -345,9 +345,112 @@
   "W7250768034",
   "W7252531496",
   "W7253710403",
-  "W7254080961"
+  "W7254080961",
+  "W7254363959",
+  "W7254402974",
+  "W7254738222",
+  "W7254741869",
+  "W7254743478",
+  "W7254754973",
+  "W7254756576",
+  "W7254893169",
+  "W7255048776",
+  "W7255064349",
+  "W7255070854",
+  "W7255198950"
  ],
  "recent": [
+  {
+   "id": "W7255198950",
+   "title": "Diffusible signal factor acts as an antimicrobial adjuvant in a surrogate model of citrus huanglongbing disease",
+   "date": "2026-12-30",
+   "type": "article",
+   "source": "Microbiology Spectrum",
+   "authors": "Mariana Bossi Esteves et al.",
+   "url": "https://doi.org/10.1128/spectrum.02393-26",
+   "open_access_url": "https://doi.org/10.1128/spectrum.02393-26",
+   "topics": [
+    "Spread, outbreaks and surveillance",
+    "Hosts, vectors and control"
+   ],
+   "places": []
+  },
+  {
+   "id": "W7255070854",
+   "title": "SURVEY OF XYLELLA FASTIDIOSA AND VERTICILLIUM DAHLIAE IN OLIVE ORCHARDS IN ARGENTINA FOR EPIDEMIOLOGICAL STUDIES",
+   "date": "2026-12-29",
+   "type": "article",
+   "source": "",
+   "authors": "Patricia Andrea Tolocka et al.",
+   "url": "https://doi.org/10.13140/rg.2.2.35848.25605",
+   "open_access_url": "",
+   "topics": [
+    "Spread, outbreaks and surveillance"
+   ],
+   "places": []
+  },
+  {
+   "id": "W7255064349",
+   "title": "Assessment of Xylem‐Feeding Auchenorrhyncha (Hemiptera: Cicadellidae and Cercopidae) Communities in Citrus Orchards of Argentina",
+   "date": "2026-12-28",
+   "type": "article",
+   "source": "Austral Entomology",
+   "authors": "Bárbara Soledad Defea et al.",
+   "url": "https://doi.org/10.1111/aen.70145",
+   "open_access_url": "",
+   "topics": [
+    "Spread, outbreaks and surveillance",
+    "Hosts, vectors and control"
+   ],
+   "places": []
+  },
+  {
+   "id": "W7254893169",
+   "title": "Multidisciplinary Assessment of Resprouting Olive Orchards Hosting Xylella fastidiosa subsp. pauca in Salento (Apulia, Italy)",
+   "date": "2026-12-25",
+   "type": "preprint",
+   "source": "Preprints.org",
+   "authors": "Giuseppe Tatulli et al.",
+   "url": "https://doi.org/10.20944/preprints202612.2808.v1",
+   "open_access_url": "https://doi.org/10.20944/preprints202612.2808.v1",
+   "topics": [
+    "Detection and remote sensing",
+    "Hosts, vectors and control"
+   ],
+   "places": [
+    "Italy",
+    "Puglia"
+   ]
+  },
+  {
+   "id": "W7254363959",
+   "title": "Molecular Polymorphism and Evolution of CYP736 Cytochrome P450 Monooxygenase Genes across Wild Vitis Species, Including Vitis rotundifolia",
+   "date": "2026-12-24",
+   "type": "preprint",
+   "source": "Research Square",
+   "authors": "Davis W. Cheng",
+   "url": "https://doi.org/10.21203/rs.3.rs-11815849/v1",
+   "open_access_url": "https://www.researchsquare.com/article/rs-11815849/v1.pdf",
+   "topics": [
+    "Hosts, vectors and control"
+   ],
+   "places": []
+  },
+  {
+   "id": "W7254402974",
+   "title": "Il requiem degli ulivi. I discorsi sulla Xylella fastidiosa tra le due sponde dell’Adriatico",
+   "date": "2026-12-22",
+   "type": "article",
+   "source": "SPONDE",
+   "authors": "Olja Perišić",
+   "url": "https://doi.org/10.15291/sponde.5352",
+   "open_access_url": "https://doi.org/10.15291/sponde.5352",
+   "topics": [],
+   "places": [
+    "Italy",
+    "Puglia"
+   ]
+  },
   {
    "id": "W7171679029",
    "title": "Multi-year SAVI time series reveal stress signals preceding olive quick decline syndrome: evidence from an Apulian outbreak hotspot",
@@ -701,6 +804,25 @@
    "places": []
   },
   {
+   "id": "W7225451399",
+   "title": "Inferring the Potential Spread of Xylella fastidiosa in Great Britain With a Mechanistic Landscape‐Scale Model",
+   "date": "2026-11-06",
+   "type": "article",
+   "source": "Plant Pathology",
+   "authors": "Flavia Occhibove et al.",
+   "url": "https://doi.org/10.1111/ppa.70322",
+   "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ppa.70322",
+   "topics": [
+    "Spread, outbreaks and surveillance",
+    "Detection and remote sensing",
+    "Hosts, vectors and control"
+   ],
+   "places": [
+    "Italy",
+    "Puglia"
+   ]
+  },
+  {
    "id": "W7225157965",
    "title": "Estrategias de saneamiento para la conservación de variedades locales de almendro infectadas por Xylella fastidiosa",
    "date": "2026-11-03",
@@ -725,25 +847,6 @@
     "Detection and remote sensing"
    ],
    "places": []
-  },
-  {
-   "id": "W7225451399",
-   "title": "Inferring the Potential Spread of Xylella fastidiosa in Great Britain With a Mechanistic Landscape‐Scale Model",
-   "date": "2026-11-01",
-   "type": "article",
-   "source": "Plant Pathology",
-   "authors": "Flavia Occhibove et al.",
-   "url": "https://doi.org/10.1111/ppa.70322",
-   "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ppa.70322",
-   "topics": [
-    "Spread, outbreaks and surveillance",
-    "Detection and remote sensing",
-    "Hosts, vectors and control"
-   ],
-   "places": [
-    "Italy",
-    "Puglia"
-   ]
   },
   {
    "id": "W7233567608",
@@ -1096,6 +1199,22 @@
    "places": []
   },
   {
+   "id": "W7212786113",
+   "title": "Spatial Risk Assessment of Xylella fastidiosa and Its Potential Vectors in South Korea Using Multiple Ecological Niche Models",
+   "date": "2026-09-14",
+   "type": "article",
+   "source": "Plant Pathology",
+   "authors": "Sunhee Yoon et al.",
+   "url": "https://doi.org/10.1111/ppa.70275",
+   "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ppa.70275",
+   "topics": [
+    "Spread, outbreaks and surveillance",
+    "Detection and remote sensing",
+    "Hosts, vectors and control"
+   ],
+   "places": []
+  },
+  {
    "id": "W7211963685",
    "title": "Nationwide Survey Using Real-Time PCR in 2024 and 2025 Supports the Absence of Xylella fastidiosa in Korea",
    "date": "2026-09-08",
@@ -1141,22 +1260,6 @@
    "places": []
   },
   {
-   "id": "W7212786113",
-   "title": "Spatial Risk Assessment of Xylella fastidiosa and Its Potential Vectors in South Korea Using Multiple Ecological Niche Models",
-   "date": "2026-09-01",
-   "type": "article",
-   "source": "Plant Pathology",
-   "authors": "Sunhee Yoon et al.",
-   "url": "https://doi.org/10.1111/ppa.70275",
-   "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ppa.70275",
-   "topics": [
-    "Spread, outbreaks and surveillance",
-    "Detection and remote sensing",
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
    "id": "W7223171153",
    "title": "Habitat use of Philaenus spumarius populations in Mediterranean regions",
    "date": "2026-09-01",
@@ -1195,7 +1298,7 @@
    "source": "Agronomy",
    "authors": "Rossella Manganiello et al.",
    "url": "https://doi.org/10.3390/agronomy16171659",
-   "open_access_url": "https://doi.org/10.3390/agronomy16171659",
+   "open_access_url": "https://www.mdpi.com/2073-4395/16/17/1659/pdf?version=1787997510",
    "topics": [
     "Spread, outbreaks and surveillance",
     "Hosts, vectors and control"
@@ -1396,6 +1499,21 @@
    "places": []
   },
   {
+   "id": "W7168993390",
+   "title": "Local Thermal Adaptation in an Insect‐Transmitted Plant Pathogen: The Role of Virulence Trade‐Offs",
+   "date": "2026-07-15",
+   "type": "article",
+   "source": "Evolutionary Applications",
+   "authors": "Monica A. Donegan et al.",
+   "url": "https://doi.org/10.1111/eva.70303",
+   "open_access_url": "https://doi.org/10.1111/eva.70303",
+   "topics": [
+    "Detection and remote sensing",
+    "Hosts, vectors and control"
+   ],
+   "places": []
+  },
+  {
    "id": "W7167886374",
    "title": "Anatomical and morphological variations associated with in vitro micrografting in olives, using clonal rootstocks",
    "date": "2026-07-10",
@@ -1492,6 +1610,22 @@
    "places": []
   },
   {
+   "id": "W7167220803",
+   "title": "Emerging risk of Xylella fastidiosa in Europe under global change",
+   "date": "2026-07-03",
+   "type": "article",
+   "source": "Biological Invasions",
+   "authors": "Eduardo Moralejo et al.",
+   "url": "https://doi.org/10.1007/s10530-026-03869-5",
+   "open_access_url": "https://link.springer.com/content/pdf/10.1007/s10530-026-03869-5.pdf",
+   "topics": [
+    "Spread, outbreaks and surveillance",
+    "Detection and remote sensing",
+    "Hosts, vectors and control"
+   ],
+   "places": []
+  },
+  {
    "id": "W7166869802",
    "title": "Comparative transcriptomics of biopesticide-treated olives subjected to Xylella infection",
    "date": "2026-07-02",
@@ -1518,37 +1652,6 @@
    "url": "https://doi.org/10.1016/j.jenvman.2026.130365",
    "open_access_url": "https://doi.org/10.2139/ssrn.6555885",
    "topics": [],
-   "places": []
-  },
-  {
-   "id": "W7167220803",
-   "title": "Emerging risk of Xylella fastidiosa in Europe under global change",
-   "date": "2026-07-01",
-   "type": "article",
-   "source": "Biological Invasions",
-   "authors": "Eduardo Moralejo et al.",
-   "url": "https://doi.org/10.1007/s10530-026-03869-5",
-   "open_access_url": "https://link.springer.com/content/pdf/10.1007/s10530-026-03869-5.pdf",
-   "topics": [
-    "Spread, outbreaks and surveillance",
-    "Detection and remote sensing",
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7168993390",
-   "title": "Local Thermal Adaptation in an Insect‐Transmitted Plant Pathogen: The Role of Virulence Trade‐Offs",
-   "date": "2026-07-01",
-   "type": "article",
-   "source": "Evolutionary Applications",
-   "authors": "Monica A. Donegan et al.",
-   "url": "https://doi.org/10.1111/eva.70303",
-   "open_access_url": "https://doi.org/10.1111/eva.70303",
-   "topics": [
-    "Detection and remote sensing",
-    "Hosts, vectors and control"
-   ],
    "places": []
   },
   {
@@ -1826,92 +1929,6 @@
    "authors": "Emerson Medeiros Del Ponte et al.",
    "url": "https://doi.org/10.1098/rstb.2025.0110",
    "open_access_url": "https://doi.org/10.1098/rstb.2025.0110",
-   "topics": [
-    "Spread, outbreaks and surveillance",
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7162878812",
-   "title": "The form could not be submitted. You may have been logged out. Please reload the page and try again",
-   "date": "2026-05-27",
-   "type": "article",
-   "source": "Revista de la Facultad de Ciencias Agrarias UNCuyo",
-   "authors": "Bárbara Soledad Defea et al.",
-   "url": "https://doi.org/10.48162/rev.39.218",
-   "open_access_url": "https://revistas.uncu.edu.ar/ojs3/index.php/RFCA/article/download/8960/9136",
-   "topics": [
-    "Spread, outbreaks and surveillance",
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7162443625",
-   "title": "From Genome Inspection to Precision Agrochemicals: A Structure-Based Antivirulence Roadmap for Sustainable Crop Protection against Xylella fastidiosa",
-   "date": "2026-05-26",
-   "type": "review",
-   "source": "Journal of Agricultural and Food Chemistry",
-   "authors": "Rosanna Caliandro et al.",
-   "url": "https://doi.org/10.1021/acs.jafc.5c16967",
-   "open_access_url": "https://pubs.acs.org/jafcau/article-pdf/74/22/16769/65545979/jf5c16967.pdf",
-   "topics": [
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7164257918",
-   "title": "Investigations and aetiological analyses on serious decline of olive trees in Apulia due to fungal microorganisms, and confusable with OQDS (Xylella fastidiosa)",
-   "date": "2026-05-26",
-   "type": "dissertation",
-   "source": "IRIS Research product catalog (Sapienza University of Rome)",
-   "authors": "Giuliano Manetti",
-   "url": "https://openalex.org/W7164257918",
-   "open_access_url": "https://hdl.handle.net/11573/1769437",
-   "topics": [],
-   "places": [
-    "Lazio",
-    "Puglia"
-   ]
-  },
-  {
-   "id": "W7162293893",
-   "title": "Il sindacato del giudice ordinario sui provvedimenti amministrativi concernenti la corretta determinazione dell'indennizzo in caso di misure contrastanti la diffusione della Xylella fastidiosa nel fondo agricolo.",
-   "date": "2026-05-25",
-   "type": "article",
-   "source": "Zenodo (CERN European Organization for Nuclear Research)",
-   "authors": "Thomas Invidia",
-   "url": "https://doi.org/10.5281/zenodo.20377974",
-   "open_access_url": "https://zenodo.org/records/20377975/files/CONTRIBUTO-FIDAF-Nota-a-Trib.-Civile-Lecce-n.-222-2026%20-%20THOMAS%20INVIDIA.pdf",
-   "topics": [],
-   "places": []
-  },
-  {
-   "id": "W7162109758",
-   "title": "RNAi-mediated gene silencing reduces survival and Xylella fastidiosa load in the insect vector Philaenus spumarius",
-   "date": "2026-05-22",
-   "type": "article",
-   "source": "Journal of Pest Science",
-   "authors": "Cecilia Parise et al.",
-   "url": "https://doi.org/10.1007/s10340-026-02050-0",
-   "open_access_url": "https://link.springer.com/content/pdf/10.1007/s10340-026-02050-0.pdf",
-   "topics": [
-    "Spread, outbreaks and surveillance",
-    "Hosts, vectors and control"
-   ],
-   "places": []
-  },
-  {
-   "id": "W7161772058",
-   "title": "Plant Diseases in the Wider Landscape",
-   "date": "2026-05-20",
-   "type": "book-chapter",
-   "source": "CABI eBooks",
-   "authors": "Dale Walters",
-   "url": "https://doi.org/10.1079/9781836995081.0005",
-   "open_access_url": "",
    "topics": [
     "Spread, outbreaks and surveillance",
     "Hosts, vectors and control"
